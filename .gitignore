@@ -1,0 +1,10 @@
+.DS_Store
+.RData
+.Rhistory
+.Rproj.user
+.Ruserdata
+.httr-oauth
+.positai
+.quarto
+c2s_pkgs.txt
+unclassified-work/
